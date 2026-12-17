@@ -7,27 +7,49 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- Create a basic student profile webpage containing:
-- Student name
-- Profile picture
-- College name
-- Semester
-- Short introduction
-- Links to useful websites -->
 
-<h1>Student Dashboard</h1>
-<!-- <img src = "images/pfp.JPG" alt = "pfp" width="50px"> -->
-<h2> Patan Multiple Campus</h2>
-<h3>Third semester</h3>
-<h2>Introduction</h2>
-<img src="images/pfp.JPG" alt="pfp again" width = "50px" srcset="">
-<p>Date: 14th december, 2026</p>
-<p> Welcome to the Day 1 of the First month of the 6 montsh journey. THis is some basic html thingy and we will be adding images and css later </p>
-</p>
+<div class="index-body">
 
-<p>Date: 15th december, 2026</p>
-<p> Added form with some bits of css </p>
-</p>
-<a href="form.html">Create A Student</a>
+<nav>
+    <ul>
+        <img src="images/logo.jpg" alt="logo" class="logo">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="attendance.html">Attendance</a></li>        
+        <li><a href="subject.html">Subject</a></li>
+        <li><a href="result.html">Result</a></li>
+        <li><a href="form.html">Create</a></li>
+    </ul>
+</nav>
+
+
+<main>
+    <h1 align="center">Student Dashboard</h1>
+    <p>Welcome to the College Website</p>
+    <h3>Semester: Third</h3>
+    <div class="attendance-container">
+        <h3>Attendance</h3>
+        <div class="progress-container">
+            <div class="progress-bar"></div>
+        </div>
+        <p>80% Attendance</p>
+    </div>
+
+    <div class="subject-container">
+        <div class="sub" id="sub1"></div>
+        <div class="sub" id="sub2"></div>
+        <div class="sub" id="sub3"></div>
+        <div class="sub" id="sub4"></div>
+        <div class="sub" id="sub5"></div>
+    </div>
+    <h2>Introduction</h2>
+    <img src="images/pfp.JPG" alt="pfp again" width = "50px" srcset="">
+    <p>Date: 14th december, 2026</p>
+    <p> Welcome to the Day 1 of the First month of the 6 montsh journey. THis is some basic html thingy and we will be adding images and css later </p>
+    <p>Date: 15th december, 2026</p>
+    <p> Added form with some bits of css </p>
+    <p> Date: 16th december <br> Completed css and linked to github</p>
+    <p>7th dec: added navbar and progress bar for attendance</p>
+</main>
+</div>
 </body>
 </html>
