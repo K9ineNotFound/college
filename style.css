@@ -89,6 +89,7 @@ hr{
     font-family: sans-serif;
 }
 
+
 .tasks-container{
     background-color: #222222;
     padding: 10px;
@@ -115,7 +116,7 @@ hr{
     /* border: 1px solid pink; */
 }
 
-.task1-total{
+.task-total{
     width: 100%;
     height: 10px;
     background-color: lightgray;
@@ -124,7 +125,7 @@ hr{
     overflow: hidden;
 }
 
-.task1-prog{
+.task-prog{
     width: 100%;
     height: 100%;
     background-color: green;
@@ -154,6 +155,7 @@ hr{
 
 .current-status{
     width: 60%;
+    height: 3%;
     /* border: 1px solid black; */
     border-radius: 8px;
     color: white;
@@ -189,7 +191,10 @@ nav{
     display: flex;
     flex-direction: column;
     background-color: black;
+    position: sticky;
+    top: 0;
 }
+
 nav ul{
     display: flex;
     flex-direction: column;
@@ -271,7 +276,7 @@ input[type="number"]{
     border: 1px solid gray;
     border-radius: 12px;
 }
-input[type="submit"]{
+input[type="button"]{
     margin-top: 10px;
     align-self: center;
     width: 50%;
@@ -283,7 +288,7 @@ input[type="submit"]{
 
 
 
-input[type="submit"]:hover{
+input[type="button"]:hover{
     cursor: pointer;
     background-color: gray;
 }
