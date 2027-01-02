@@ -71,7 +71,8 @@
     <div class="tasks-container">
         <div>
         <h3 align="center">To do list</h3>
-                <ol class="tasks-list"> 
+                <ol id="tasks-list"> </ol> 
+                <template class="task-template">
                     <li class="task"> 
                     <span class="task-message">Complete Dashboard</span>
                 <div class="task1-container">
@@ -81,17 +82,17 @@
                     </div>            
                 </div>
                 <div class="message">
-                    <p class="percent">100%</p>
+                    <p class="percent"></p>
                     
                 </div>
             </div> 
             </li>   
-                </ol>
+                </template>
             </div>
         <form action="" class = "add-task">
             <p class="tasks-paragraph"></p>
             <input type="text" name="" id="task-asker" placeholder="Add your tasks here">
-            <input type="button" value="Add" class="add" onclick="add()">
+            <input type="submit" value="Add" class="add">
         </form>
     </div>
 </div>
